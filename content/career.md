@@ -77,6 +77,7 @@ summary: "Where Andrea Gemelli has worked and studied, plus teaching, talks and 
 
 ## Unsorted
 
+- [We ranked 3rd](https://luma.com/o1eopuwy) 🥉 with a [health prevention RPG](https://github.com/andreagemelli/health-hack) @ Alan x Qovery x AWS: AI Health Hack 2 in Paris, also winning the Qovery *Claude in Production* and Alan *Play* challenges and placing 2nd on the [deployments leaderboard](https://hackathon2026.qovery.com/leaderboard) (€900 total) 💶
 - Recognized [outstanding reviewer](https://icdar2026.org/index.php/outstanding-reviewer/) 🏆 @ ICDAR 2026
 - [Sophia Yang mentioned](https://www.linkedin.com/feed/update/urn:li:activity:7373527723668893696/) 🗣️ our project @ [Mistral AI MCP Hackathon](https://cerebralvalley.ai/e/mistral-mcp-hackathon)
 - [We ranked 3rd](https://www.linkedin.com/feed/update/urn:li:ugcPost:7332751027466665985/?originTrackingId=wzHnl2xZtoiJ4dFQlRFepA%3D%3D) 🥉 with [EasyMCP](https://github.com/remorses/easymcp) @ {Tech: Europe} AI Hackathon in Paris
