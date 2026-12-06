@@ -453,10 +453,12 @@ if (args.includes('--serve')) {
   };
   http
     .createServer((req, res) => {
-      const url = decodeURIComponent(req.url.split('?')[0]);
+      let url;
+      try { url = decodeURIComponent(req.url.split('?')[0]); } catch { return res.writeHead(400).end(); }
       // Contain path traversal: the resolved file must stay inside dist/.
       let file = path.join(OUT, url);
-      if (!path.resolve(file).startsWith(OUT)) return res.writeHead(403).end();
+      const abs = path.resolve(file);
+      if (abs !== OUT && !abs.startsWith(OUT + path.sep)) return res.writeHead(403).end();
       if (fs.existsSync(file) && fs.statSync(file).isDirectory()) file = path.join(file, 'index.html');
       if (!fs.existsSync(file)) {
         res.writeHead(404, { 'content-type': 'text/html' });
